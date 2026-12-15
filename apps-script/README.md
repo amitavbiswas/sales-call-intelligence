@@ -4,6 +4,25 @@ The code of the SMI sales dashboard: 14 script files and one web page. It is the
 
 No login, key or file ID is stored in this repository. The [setup](#setup) below shows where each value goes.
 
+## How the files fit together
+
+```mermaid
+flowchart LR
+    F[4 SMI Fetch files<br/>calls, sales, sold, unsold] --> S[(Google Sheet)]
+    C[ChatImport] --> S
+    P[Pipeline] --> S
+    S --> E[Dash 2 Engine<br/>reads and tags calls]
+    E --> B[Dash 4 Build<br/>builds the snapshot]
+    B --> M[Dash 5 Mine<br/>new topics]
+    B --> N[Dash 6 Pain<br/>pain points]
+    B --> H[Dash 7 Handle<br/>answers to worries]
+    B --> A[Dash 8 AI<br/>checked summaries]
+    I[Index.html<br/>web page] --> W[Dash 3 Web<br/>login and data]
+    W --> E
+```
+
+`Dash 1 Core` holds small shared functions that the other `Dash` files use. The diagram shows the main links, not every call.
+
 ## Setup
 
 You need a Google account and a Metabase account with saved questions for calls and sales.
