@@ -1,12 +1,34 @@
+<!-- house-style -->
+<div align="center">
+
+<a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html"><img src="screenshots/overview.png" alt="Overview page: calls by type, week over week, drop-off and sales per day" width="100%"></a>
+
 # Sales Call Intelligence
+
+<p><b>Reads recorded Bangla sales calls every night and shows why shops bought, why they did not, and who to call next.</b></p>
+
+<p><img src="https://img.shields.io/badge/Google%20Apps%20Script-JavaScript-ffb547?style=flat-square&labelColor=070b1a&logo=googleappsscript&logoColor=white" alt="Google Apps Script JavaScript">
+<img src="https://img.shields.io/badge/SQL-Metabase-ffb547?style=flat-square&labelColor=070b1a&logo=metabase&logoColor=white" alt="SQL Metabase">
+<img src="https://img.shields.io/badge/Storage-Google%20Sheets-ffb547?style=flat-square&labelColor=070b1a&logo=googlesheets&logoColor=white" alt="Storage Google Sheets">
+<img src="https://img.shields.io/badge/AI-gpt--oss%20120b-ffb547?style=flat-square&labelColor=070b1a" alt="AI gpt-oss 120b">
+<img src="https://img.shields.io/badge/Tests-651%20checks-ffb547?style=flat-square&labelColor=070b1a" alt="Tests 651 checks"></p>
+
+<p><a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html">Case study and video</a> &nbsp;·&nbsp; <a href="#architecture">Architecture</a> &nbsp;·&nbsp; <a href="#try-the-demo">Try the demo</a> &nbsp;·&nbsp; <a href="#more-detail">Docs</a></p>
+
+</div>
+
+---
+
+| At a glance | |
+|---|---|
+| **Ready** | before 7 AM, every day |
+| **Calls covered** | 27,000+ in every 15-day window |
+| **Dashboard** | 11 pages |
+| **Automated checks** | 651 |
 
 A daily system that reads recorded Bangla sales calls and shows why shops bought, why they did not, and who to call next. It is ready before 7 AM, and covers more than 27,000 calls in every 15-day window.
 
 I designed and built all of it for a Bangladeshi software company: the data pipeline, the rules engine, the web app, the AI layer and the tests. Inside the company it is called the SMI Sales Dashboard.
-
-**[Read the full case study with video](https://amitavbiswas.github.io/work/sales-call-intelligence.html)**
-
-![Overview page: calls by type, week over week, drop-off and sales per day](screenshots/overview.png)
 
 ## The problem
 
@@ -45,7 +67,6 @@ It uses tools the company already had, so there was no new server to run.
 7. **Find new topics.** Smoothed log-odds finds phrases that became common and have no rule yet.
 
 ![Each worry, with how often it was countered, acknowledged or not answered](screenshots/worries.png)
-
 The details are in [docs/algorithm.md](docs/algorithm.md).
 
 ## Checks on the AI
@@ -88,19 +109,15 @@ It is a simplified version written for this repository. The real code is in [app
 **Why shops did not buy, and what agents missed**
 
 ![Worries heard in open shops, and gaps in the calls](screenshots/not-bought.png)
-
 **The playbook for one worry**
 
 ![Playbook for the worry: busy, call later](screenshots/playbook.png)
-
 **Which answers go with a sale**
 
 ![Answer techniques with the sold rate when used and not used](screenshots/answers.png)
-
 **Pain points, this week against last week**
 
 ![Pain points marked rising, falling or steady](screenshots/pain-points.png)
-
 A short screen recording is in [docs/walkthrough.mp4](docs/walkthrough.mp4).
 
 ## What is not proven yet
@@ -126,6 +143,12 @@ A short screen recording is in [docs/walkthrough.mp4](docs/walkthrough.mp4).
 
 The screenshots and video come from the real tool and show totals only. This repository has no call recordings, transcripts or customer data. Logins and file IDs in the code are blank.
 
-## Author
+---
 
-Amitav Biswas, Senior Data & BI Analyst. [Portfolio](https://amitavbiswas.github.io)
+<div align="center">
+
+<b>Amitav Biswas</b> · Senior Data &amp; BI Analyst · Dhaka, Bangladesh
+
+<a href="https://amitavbiswas.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html">Case study</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">More projects</a>
+
+</div>
